@@ -1,0 +1,95 @@
+.staff-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 2rem;
+  padding-bottom: 2rem;
+}
+
+.staff-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+  border-bottom: 5px solid #ccc;
+  display: flex;
+  flex-direction: column;
+
+  &:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  }
+  &.gryffindor {
+    border-color: var(--gryffindor-primary);
+    .house-badge { background: var(--gryffindor-primary); color: var(--gryffindor-accent); }
+  }
+  &.slytherin {
+    border-color: var(--slytherin-primary);
+    .house-badge { background: var(--slytherin-primary); color: var(--slytherin-accent); }
+  }
+  &.hufflepuff {
+    border-color: var(--hufflepuff-primary);
+    .house-badge { background: var(--hufflepuff-primary); color: var(--hufflepuff-accent); }
+  }
+  &.ravenclaw {
+    border-color: var(--ravenclaw-primary);
+    .house-badge { background: var(--ravenclaw-primary); color: var(--ravenclaw-accent); }
+  }
+
+  .img-container {
+    height: 280px;
+    width: 100%;
+    overflow: hidden;
+    background-color: #e0e0e0;
+    position: relative;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    /* Effet de zoom sur l'image au survol de la carte */
+  }
+  
+  &:hover .img-container img {
+    transform: scale(1.1);
+  }
+
+  .content {
+    padding: 1.2rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+
+    h3 {
+      margin: 0;
+      font-size: 1.2rem;
+      color: var(--text-main);
+      margin-bottom: 0.5rem;
+    }
+
+    .house-badge {
+      align-self: flex-start;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      font-weight: bold;
+      padding: 4px 10px;
+      border-radius: 20px;
+      margin-bottom: 1rem;
+      background: #7f8c8d;
+      color: white;
+    }
+
+    .patronus {
+      margin-top: auto; /* Pousse le patronus vers le bas */
+      font-size: 0.9rem;
+      color: #6c5ce7;
+      font-style: italic;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+  }
+}

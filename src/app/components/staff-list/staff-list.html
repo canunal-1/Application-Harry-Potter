@@ -1,0 +1,18 @@
+<div class="staff-grid">
+  @for (member of staff(); track member.id) {
+    <div class="staff-card" [class]="member.house.toLowerCase() || 'unknown'">
+      <div class="img-container">
+        <img [src]="member.image || 'https://placehold.co/300x450?text=Poudlard'" 
+             [alt]="member.name"
+             loading="lazy">
+      </div>
+      <div class="content">
+        <h3>{{ member.name }}</h3>
+        <span class="house-badge">{{ member.house || 'Staff' }}</span>
+        @if (member.patronus) {
+          <p class="patronus">✨ {{ member.patronus }}</p>
+        }
+      </div>
+    </div>
+  }
+</div>

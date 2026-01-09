@@ -1,0 +1,44 @@
+.char-page {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.sticky-header {
+  position: sticky;
+  top: 0;
+  background: #fafafa; // Doit correspondre au fond de app.component
+  padding: 1rem 0;
+  z-index: 10;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 1rem;
+
+  h2 {
+    margin-top: 0;
+    color: #2c3e50;
+  }
+}
+
+.active-banner {
+  background: #d4edda;
+  color: #155724;
+  padding: 12px;
+  border-radius: 6px;
+  text-align: center;
+  border: 1px solid #c3e6cb;
+  animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.placeholder-banner {
+  color: #888;
+  text-align: center;
+  padding: 12px;
+  font-style: italic;
+  background: #e9ecef;
+  border-radius: 6px;
+}
+
+@keyframes popIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}

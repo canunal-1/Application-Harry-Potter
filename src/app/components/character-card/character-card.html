@@ -1,0 +1,16 @@
+<div class="char-row" [class.active]="isActive()">
+  <img 
+    [src]="character().image || 'https://placehold.co/50x50?text=HP'" 
+    [alt]="character().name"
+    loading="lazy"
+  >
+  
+  <div class="info">
+    <strong>{{ character().name }}</strong>
+    <small>{{ character().house || 'Sans maison' }}</small>
+  </div>
+
+  <button (click)="onSelect.emit(character().name)">
+    {{ isActive() ? 'Actif' : 'Sélectionner' }}
+  </button>
+</div>

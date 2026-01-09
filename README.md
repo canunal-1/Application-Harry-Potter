@@ -1,59 +1,66 @@
-# HpApp
+# HpApp — Application Harry Potter 🧙‍♂️
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.4.
+**HpApp** est une petite application front-end construite avec **Angular** qui permet de consulter des personnages et membres du personnel de l'univers Harry Potter. Elle sert d'exemple pédagogique pour la structure d'une application Angular, les composants réutilisables et les tests unitaires.
 
-## Development server
+---
 
-To start a local development server, run:
+##  Fonctionnalités
+
+- Liste des personnages (pages et composants dédiés)
+- Composants réutilisables : `character-card`, `staff-list`
+- Services pour la logique métier et les données (`src/app/services/hp.ts`)
+- Tests unitaires avec **Vitest**
+- Styles modulaires (SCSS)
+
+---
+
+## Technologies
+
+- Angular 21
+- TypeScript
+- Vitest (tests unitaires)
+- SCSS
+
+---
+
+##  Installation & démarrage
+
+Pré-requis : Node.js (>=18) et npm ou pnpm.
+
+1. Installer les dépendances :
 
 ```bash
+npm install
+# ou
+pnpm install
+```
+
+2. Lancer le serveur de développement :
+
+```bash
+npm start
+# ou
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+3. Ouvrir le navigateur : http://localhost:4200/
 
-## Code scaffolding
+> Le serveur rechargera automatiquement l'application lors des modifications.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
-```
+## Scripts utiles
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+- Démarrer le serveur : `npm start` / `ng serve`
+- Construire pour production : `npm run build` / `ng build`
+- Lancer les tests unitaires : `npm test` / `ng test`
+- Exécuter les tests end-to-end (si configurés) : `npm run e2e` / `ng e2e`
 
-```bash
-ng generate --help
-```
+---
 
-## Building
+## Structure du projet (extraits)
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- `src/app/components/` — composants réutilisables (`character-card`, `staff-list`)
+- `src/app/pages/` — pages principales (`characters-page`, `staff-page`)
+- `src/app/services/` — services et logique métier (`hp.ts`)
+- `src/app/models/` — types et interfaces (`hp.types.ts`)
